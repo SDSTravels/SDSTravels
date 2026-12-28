@@ -2590,6 +2590,40 @@ body {
     color: var(--coral);
 }
 
+.about-video-section {
+    padding-block: 58px 64px;
+    background: #fff;
+}
+
+.about-video-heading {
+    margin-bottom: 22px;
+}
+
+.about-video-heading .eyebrow {
+    margin-bottom: 10px;
+}
+
+.about-video-heading h2 {
+    margin: 0;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.12;
+}
+
+.about-video-heading h2 em {
+    color: var(--coral);
+    font-style: normal;
+}
+
+.about-video-player {
+    width: 100%;
+    max-height: 680px;
+    display: block;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background: #071f50;
+    object-fit: contain;
+}
+
 .fleet-showcase {
     padding-block: 60px 68px;
     background: #f3f7fc;
